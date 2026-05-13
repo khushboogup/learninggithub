@@ -1,2 +1,3 @@
 git init means start recording changes
 hi this is me
+add more file
