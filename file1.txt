@@ -1,3 +1,6 @@
 git init means start recording changes
 hi this is me
 add more file
+
+
+git log used to see all commit is being done
