@@ -1,3 +1,4 @@
 git branch
 git branch bug-fix create new branch
 git checkout bug-fix change the pointer to other branch
+fix another fix
